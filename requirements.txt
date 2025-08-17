@@ -1,0 +1,4 @@
+# Core dependencies for VTK Python Tests workflow
+requests>=2.31.0
+GitPython>=3.1.0  
+tqdm>=4.65.0

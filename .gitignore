@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# Project specific - generated/downloaded content
+data/vtk_source/
+data/vtk_release_data/
+data/images/
+data/processed/
+docs/
+
+# Downloaded archives
+*.zip
+*.tar.gz
